@@ -44,7 +44,7 @@ class IPlugin(object):
 
 Each plugin class must implement the `start` method and must inherit from `IPlugin` class.
 
-The plugin has several attributes that must be overwrite with the specific values:
+The plugin has several attributes that must be overwritten by the specific values:
   * `NAME` - This is a internal plugin name and must be unique.
   * `DESCRIPTION` - This is a plugin description used in logging and status reporting. 
   * `TYPE` - String representing one of the predefined types determining the installation phase when the plugin is being launched:
