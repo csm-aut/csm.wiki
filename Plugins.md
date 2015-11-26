@@ -59,6 +59,6 @@ The plugin has several attributes that must be overwritten by the specific value
   * `VERSION` - Plugin version for informational purposes only and version tracking
   * `FAMILY` - Currently only `ASR9K` is defined and supported
 
-The plugin provides the helper method simplifying the any output file to be stored in the CSM Server Job specific directory for the further reference and post install checking. This method will be depreciated.
+The plugin provides the helper method simplifying the any output file to be stored in the CSM Server Job specific directory for the further reference and post install checking. This method will be deprecated.
 
 
