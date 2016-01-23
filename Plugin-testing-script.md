@@ -14,7 +14,7 @@ The list of supported commands:
       run   Run plugin
 
 
-Options for command **list**
+Options for command **list**:
 
     ./plugin_tester.py list --help
     Usage: plugin_tester.py list [OPTIONS]
@@ -29,7 +29,7 @@ Options for command **list**
                                       plugin.
       --help                          Show this message and exit.`
 
-Options for command **run**
+Options for command **run**:
 
     ./plugin_tester.py run --help
     Usage: plugin_tester.py run [OPTIONS] PLUGIN_NAME
@@ -58,8 +58,8 @@ Options for command **run**
 
 Here is the example of listing all available plugins for ASR9K platform:
 
-        ./plugin_tester.py list --detail --platform=ASR9K
-	Plugins for platform: ASR9K
+    ./plugin_tester.py list --detail --platform=ASR9K
+    Plugins for platform: ASR9K
 	Number of plugins: 14
 
 	Name: Config Backup
