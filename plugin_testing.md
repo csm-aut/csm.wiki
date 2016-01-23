@@ -15,6 +15,7 @@ The list of supported commands.
 
 
 Options for command 'list'
+
     ./plugin_tester.py list --help
     Usage: plugin_tester.py list [OPTIONS]
     
