@@ -11,7 +11,7 @@ The list of supported commands:
 
     Commands:
       list  List plugins
-      run   Run plugin`
+      run   Run plugin
 
 
 Options for command 'list'
@@ -54,3 +54,124 @@ Options for command 'run'
       --repository_url TEXT           The package repository URL. (i.e.
                                       tftp://server/dir
       --help                          Show this message and exit.
+
+
+Here is the example list of all plugins for ASR9K platform:
+
+`./plugin_tester.py list --detail --platform=ASR9K`
+`Plugins for platform: ASR9K`
+`Number of plugins: 14`
+
+`Name: Config Backup`
+`Platforms: ASR9K, NCS6K, CRS`
+`Phases: Pre-Upgrade, Post-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/cfg_backup`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin captures device configuration and stores in the log directory.`
+
+`Name: Failed Config Check`
+`Platforms: ASR9K`
+`Phases: Post-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/cfg_failed_startup_check`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin checks if there was no failed configuration during startup.`
+
+`Name: ISIS Neighbor Check`
+`Platforms: ASR9K, NCS6K`
+`Phases: Pre-Upgrade, Post-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/check_isis_neighbors`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin checks the number of ISIS neighbors before and after up upgrade.`
+
+`Name: Custom Command Capture`
+`Platforms: ASR9K, NCS6K`
+`Phases: Pre-Upgrade, Post-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/cmd_capture`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin captures the custom commands on the device and stores in the log directory.`
+
+`Name: Disk Space Check`
+`Platforms: ASR9K`
+`Phases: Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/disk_space_check`
+`Author: Prasad S R`
+`Version: 1.0`
+`Description: This plugin checks if filesystem is read/write and there is enough space on filesystem.`
+
+`Name: Error, Traceback, Crash Check`
+`Platforms: ASR9K`
+`Phases: Post-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/err_core_check`
+`Author: Prasad S R, Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin checks post upgrade log against any errors, tracebacks of crashinfos.`
+
+`Name: Install Activate`
+`Platforms: ASR9K`
+`Phases: Activate`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/install_activate`
+`Author: Suryakant Kewat, Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin activates packages in the system. May cause device reload.`
+
+`Name: Install Add`
+`Platforms: ASR9K`
+`Phases: Add`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/install_add`
+`Author: Suryakant Kewat, Klaudius Staniek`
+`Version: 1.0`
+`Description: This plugin copies packages to device and adds it to the system.`
+
+`Name: Install Commit`
+`Platforms: ASR9K`
+`Phases: Commit`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/install_commit`
+`Author: Prasad S R, Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin commits the activate packages on the system.`
+
+`Name: Install Deactivate`
+`Platforms: ASR9K`
+`Phases: Deactivate`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/install_deactivate`
+`Author: Suryakant Kewat, Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin deactivates packages on the system. This may cause device reload.`
+
+`Name: Install Remove`
+`Platforms: ASR9K`
+`Phases: Remove`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/install_remove`
+`Author: Suryakant Kewat, Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin removes packages from the system.`
+
+`Name: Repository Reachability Check`
+`Platforms: ASR9K`
+`Phases: Pre-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/ping_test`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin checks repository reachability from the device.`
+
+`Name: Node Redundancy Check`
+`Platforms: ASR9K`
+`Phases: Pre-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/redundancy_check`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin checks the status of all nodes before upgrade.`
+
+`Name: Node Status Check`
+`Platforms: ASR9K`
+`Phases: Pre-Upgrade, Post-Upgrade`
+`Module: /Users/klstanie/PycharmProjects/github.com/kstaniek/csm/csmserver/horizon/plugins/node_status/asr9k/node_status`
+`Author: Klaudiusz Staniek`
+`Version: 1.0`
+`Description: This plugin checks if all nodes are in valid state for upgrade.`
+
+
