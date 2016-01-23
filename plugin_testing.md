@@ -1,20 +1,20 @@
 For plugin development and testing there is a python script tool available:
 
     `
-./plugin_tester.py --help
-Usage: plugin_tester.py [OPTIONS] COMMAND [ARGS]...
+    ./plugin_tester.py --help
+    Usage: plugin_tester.py [OPTIONS] COMMAND [ARGS]...
+    
+      This script allows maintaining and executing the plugins.
+    
+    Options:
+      --help  Show this message and exit.
 
-  This script allows maintaining and executing the plugins.
+    Commands:
+      list  List plugins
+      run   Run plugin`
 
-Options:
-  --help  Show this message and exit.
 
-Commands:
-  list  List plugins
-  run   Run plugin`
-
-`
-./plugin_tester.py list --help
+    ./plugin_tester.py list --help
 Usage: plugin_tester.py list [OPTIONS]
 
   List all the plugins available.
