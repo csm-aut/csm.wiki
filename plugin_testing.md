@@ -1,6 +1,7 @@
 For plugin development and testing there is a python script tool available:
 
-`./plugin_tester.py --help
+`
+./plugin_tester.py --help
 Usage: plugin_tester.py [OPTIONS] COMMAND [ARGS]...
 
   This script allows maintaining and executing the plugins.
@@ -12,7 +13,8 @@ Commands:
   list  List plugins
   run   Run plugin`
 
-`./plugin_tester.py list --help
+`
+./plugin_tester.py list --help
 Usage: plugin_tester.py list [OPTIONS]
 
   List all the plugins available.
@@ -25,7 +27,8 @@ Options:
                                   plugin.
   --help                          Show this message and exit.`
 
-`./plugin_tester.py run --help
+`
+./plugin_tester.py run --help
 Usage: plugin_tester.py run [OPTIONS] PLUGIN_NAME
 
   Run specific plugin on the device.
