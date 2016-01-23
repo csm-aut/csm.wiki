@@ -173,3 +173,23 @@ Here is the example of listing all available plugins for ASR9K platform:
 	Author: Klaudiusz Staniek
 	Version: 1.0
 	Description: This plugin checks if all nodes are in valid state for upgrade.
+
+Example of plugin execution:
+
+    ./plugin_tester.py run --url=telnet://cisco:cisco@172.28.98.4 --phase=Pre-Upgrade "Custom Command Capture" --cmd="show running"
+    [CSM Status] Device Discovery Pending
+    [CSM Status] Platform detected: ASR9K
+    [CSM Status] Device Connection Pending
+    [CSM Status] Device Connected Successfully
+    [CSM Status] Number of plugins: 1
+    [CSM Status] Plugins to be launched: Custom Command Capture
+    [CSM Status] Launching Custom Command Capture Plugin
+    [CSM Status] Output of 'show running' command saved to show-running.PRE-UPGRADE.txt
+    [CSM Status] Finished Custom Command Capture Plugin
+
+     Plugin execution finished.
+
+    Log files dir: /tmp
+     /tmp/session.log - device session log
+     /tmp/plugins.log - plugin execution log
+     /tmp/condoor.log - device connection debug log
