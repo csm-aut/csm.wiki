@@ -29,6 +29,7 @@ Options for command 'list'
                                       plugin.
       --help                          Show this message and exit.`
 
+Options for command 'run'
 
     ./plugin_tester.py run --help
     Usage: plugin_tester.py run [OPTIONS] PLUGIN_NAME
