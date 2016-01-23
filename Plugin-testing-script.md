@@ -1,5 +1,5 @@
 For plugin development and testing there is a python script tool available.
-The list of supported commands.
+The list of supported commands:
 
     ./plugin_tester.py --help
     Usage: plugin_tester.py [OPTIONS] COMMAND [ARGS]...
