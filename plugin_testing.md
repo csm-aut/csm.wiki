@@ -1,6 +1,6 @@
 For plugin development and testing there is a python script tool available:
 
-`
+    `
 ./plugin_tester.py --help
 Usage: plugin_tester.py [OPTIONS] COMMAND [ARGS]...
 
