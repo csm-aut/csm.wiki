@@ -14,9 +14,9 @@ The list of supported commands:
       run   Run plugin
 
 
-Options for command 'list'
+Options for command **list**
 
-    **./plugin_tester.py list --help**
+    ./plugin_tester.py list --help
     Usage: plugin_tester.py list [OPTIONS]
     
       List all the plugins available.
@@ -29,7 +29,7 @@ Options for command 'list'
                                       plugin.
       --help                          Show this message and exit.`
 
-Options for command *run*
+Options for command **run**
 
     ./plugin_tester.py run --help
     Usage: plugin_tester.py run [OPTIONS] PLUGIN_NAME
