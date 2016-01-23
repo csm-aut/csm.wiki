@@ -1,7 +1,7 @@
 For plugin development and testing there is a python script tool available.
 The list of supported commands:
 
-    **./plugin_tester.py --help**
+    ./plugin_tester.py --help
     Usage: plugin_tester.py [OPTIONS] COMMAND [ARGS]...
     
       This script allows maintaining and executing the plugins.
@@ -29,9 +29,9 @@ Options for command 'list'
                                       plugin.
       --help                          Show this message and exit.`
 
-Options for command 'run'
+Options for command *run*
 
-    **./plugin_tester.py run --help**
+    ./plugin_tester.py run --help
     Usage: plugin_tester.py run [OPTIONS] PLUGIN_NAME
     
       Run specific plugin on the device.
@@ -58,7 +58,7 @@ Options for command 'run'
 
 Here is the example of listing all available plugins for ASR9K platform:
 
-	**./plugin_tester.py list --detail --platform=ASR9K**
+        ./plugin_tester.py list --detail --platform=ASR9K
 	Plugins for platform: ASR9K
 	Number of plugins: 14
 
